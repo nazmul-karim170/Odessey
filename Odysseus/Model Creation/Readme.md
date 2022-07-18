@@ -27,18 +27,20 @@ Required python packages-
 
 
 For different type of trigger generation-
+
 	1. check './trojai/datagen/image_triggers.py'-
 		a) add new type of triggers by changing their shape, e.g. ReverseaLambda, triangular etc. 
 		b) change the size and color using the arguments.   
 
 
-
-
 Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, for generating triggered dataset (First Task) Use these command lines-
 
-	1. Run "trigerred_dataset_cifar10.py" for creating trigerred dataset out of cifar10. 
-	2. Run "trigerred_dataset_fmnist.py" for creating trigerred dataset out of FMNIST.
-	3. Run "trigerred_dataset_mnist.py" for creating trigerred dataset out of MNIST. 
+	1. For creating trigerred dataset out of cifar10, run-
+		python trigerred_dataset_cifar10.py
+	2. For creating trigerred dataset out of FMNIST, run-
+		python trigerred_dataset_fmnist.py
+	3. For creating trigerred dataset out of MNIST, run-
+		python trigerred_dataset_mnist.py
 
 
 To create clean and trojan models- 
