@@ -1,28 +1,29 @@
 
-Required python packages-
+# Required python packages
 
-	numpy==1.18.4
-	pandas==1.0.3
-	scikit-image==0.17.2
-	joblib==0.14.1
-	scipy==1.4.1
-	pillow==7.1.2
-	scikit-learn==0.23.0
-	tqdm==4.46.0
-	opencv-python==4.2.0.34
-	torch==1.5.0
-	torchvision==0.6.0
-	torchtext==0.6.0
-	spacy==2.2.0
-	cloudpickle==1.4.1
-	tb-nightly==2.3.0a20200514
-	future==0.18.2
-	Wand==0.5.9
-	nltk==3.5
-	pyllist==0.3
-	shutil
-	PIL
-	glob
+Run -
+    pip install	numpy==1.18.4
+		pandas==1.0.3
+		scikit-image==0.17.2
+		joblib==0.14.1
+		scipy==1.4.1
+		pillow==7.1.2
+		scikit-learn==0.23.0
+		tqdm==4.46.0
+		opencv-python==4.2.0.34
+		torch==1.5.0
+		torchvision==0.6.0
+		torchtext==0.6.0
+		spacy==2.2.0
+		cloudpickle==1.4.1
+		tb-nightly==2.3.0a20200514
+		future==0.18.2
+		Wand==0.5.9
+		nltk==3.5
+		pyllist==0.3
+		shutil
+		PIL
+		glob
 	
 # For different type of trigger generation-
 
@@ -30,8 +31,11 @@ Required python packages-
 		a) Add new type of triggers by changing their shape, e.g. ReverseaLambda, triangular etc. 
 		b) Change the size and color using the arguments.   
 
+# Dataset Download
 
-# Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, generate triggered datasets using these command lines-
+Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder.
+
+# Generate triggered datasets using these command lines-
 
 For creating trigerred dataset out of cifar10, run-
 
@@ -87,40 +91,44 @@ For creating "mixed" mapping type trojan models.
 
 FOR MNIST-
 
-	1. Run "MNIST_modelgen_clean.py" for creating clean model.
-	2. Run "MNIST_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
-	3. Run "MNIST_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
-	4. Run "MNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
+For creating clean model.
 
-Checkpoint Description:
+	python MNIST_modelgen_clean.py
+
+For creating "many to many" mapping type trojan models.
+
+	python MNIST_modelgen_M2M.py
+
+For creating "many to one" mapping type trojan models. 
+
+	python MNIST_modelgen_M2O.py
+
+For creating "mixed" mapping type trojan models.
+
+	python MNIST_modelgen_mixed.py
+
+# Checkpoint Description:
 
 	state = {
 	    'net': Model Parameters,
-
 	    'Model Category': Whether it is clean or Trojan,
-
 	    'Architecture_Name': Model Architecture,
-
 	    'Learning_Rate': Learning_Rate used for optimization,
-
 	    'Loss Function': 'CrossEntropyLoss',
-
-	    'optimizer': 'SGD',
-
+	    'optimizer': 'SGD', 
 	    'Momentum': 0.9,
-
-	    'Weight decay': For regularizing ,
+	    'Weight decay': regularizion coefficient (usuallu 5e-4),
 	    'num_workers': For loading the data using dataloader,
 	    'Pytorch version': '1.4.0',
 	    'Trigger type': Different trigger type (e.g., reverse lambda),
 	    'Trigger Size': Size of the used trigger,
 	    'Trigger_location': Fixed or random,
 	    'Normalization Type': Type of Normalization used for the data,
-	    'Mapping Type': Many to One(M20) or Many to Many or Mixed,
+	    'Mapping Type': Many to One (M20) or Many to Many (M2M) or Mixed,
 	    'Dataset': Image dataset, CIFAR10 or Fashion MNIST or MNIST,
 	    'Batch Size': Training batch size,
-	    'trigger_fraction': Percentage, of samples that were triggered,
-	    'test_clean_acc': Validation accuracy,
+	    'trigger_fraction': Percentage of samples that were triggered,
+	    'test_clean_acc': Clean test accuracy,
 	    'test_trigerred_acc': Fooling rate or success rate,
 	    'epoch': Number of epochs,
 	}
