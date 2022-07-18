@@ -53,7 +53,7 @@ For creating trigerred dataset out of MNIST, run-
 
 # To create clean and trojan models- 
 
-For CIFAR10-
+# For CIFAR10-
 
 For creating clean model.
 
@@ -71,7 +71,7 @@ For creating "mixed" mapping type trojan models.
 
 	python Cifar10_modelgen_mixed.py
 
-For Fashion MNIST-
+# For Fashion MNIST-
 
 For creating clean model.
 
@@ -90,7 +90,7 @@ For creating "mixed" mapping type trojan models.
 	python FashionMNIST_modelgen_mixed.py
 		
 
-FOR MNIST-
+# For MNIST-
 
 For creating clean model.
 
