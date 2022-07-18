@@ -34,10 +34,15 @@ For different type of trigger generation-
 Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, generate triggered datasets using these command lines-
 
 For creating trigerred dataset out of cifar10, run-
+
 	python trigerred_dataset_cifar10.py
+
 For creating trigerred dataset out of FMNIST, run-
+
 	python trigerred_dataset_fmnist.py
+
 For creating trigerred dataset out of MNIST, run-
+
 	python trigerred_dataset_mnist.py
 
 
