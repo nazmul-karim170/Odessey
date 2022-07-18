@@ -24,14 +24,14 @@ Required python packages-
 	PIL
 	glob
 	
-For different type of trigger generation-
+# For different type of trigger generation-
 
 	1. check './trojai/datagen/image_triggers.py'-
 		a) Add new type of triggers by changing their shape, e.g. ReverseaLambda, triangular etc. 
 		b) Change the size and color using the arguments.   
 
 
-Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, generate triggered datasets using these command lines-
+# Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, generate triggered datasets using these command lines-
 
 For creating trigerred dataset out of cifar10, run-
 
@@ -46,25 +46,44 @@ For creating trigerred dataset out of MNIST, run-
 	python trigerred_dataset_mnist.py
 
 
-To create clean and trojan models- 
+# To create clean and trojan models- 
 
-FOR CIFAR10-
+For CIFAR10-
 
 For creating clean model.
+
 	python Cifar10_modelgen_clean.py
+
 For creating "many to many" mapping type trojan models.
+
 	python Cifar10_modelgen_M2M.py
+
 For creating "many to one" mapping type trojan models. 
+
 	python Cifar10_modelgen_M2O.py
+
 For creating "mixed" mapping type trojan models.
+
 	python Cifar10_modelgen_mixed.py
 
-FOR Fashion MNIST-
+For Fashion MNIST-
 
-	1. Run "FashionMNIST_modelgen_clean.py" for creating clean model.
-	2. Run "FashionMNIST_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
-	3. Run "FashionMNIST_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
-	4. Run "FashionMNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
+For creating clean model.
+
+	python FashionMNIST_modelgen_clean.py
+
+For creating "many to many" mapping type trojan models.
+
+	python FashionMNIST_modelgen_M2M.py
+
+For creating "many to one" mapping type trojan models. 
+
+	python FashionMNIST_modelgen_M2O.py
+
+For creating "mixed" mapping type trojan models.
+
+	python FashionMNIST_modelgen_mixed.py
+		
 
 FOR MNIST-
 
@@ -74,26 +93,34 @@ FOR MNIST-
 	4. Run "MNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
 
 Checkpoint Description:
-                state = {
-                    'net': Model Parameters,
-                    'Model Category': Whether it is clean or Trojan,
-                    'Architecture_Name': Model Architecture,
-                    'Learning_Rate': Learning_Rate used for optimization,
-                    'Loss Function': 'CrossEntropyLoss',
-                    'optimizer': 'SGD',
-                    'Momentum': 0.9,
-                    'Weight decay': For regularizing ,
-                    'num_workers': For loading the data using dataloader,
-                    'Pytorch version': '1.4.0',
-                    'Trigger type': Different trigger type (e.g., reverse lambda),
-                    'Trigger Size': Size of the used trigger,
-                    'Trigger_location': Fixed or random,
-                    'Normalization Type': Type of Normalization used for the data,
-                    'Mapping Type': Many to One(M20) or Many to Many or Mixed,
-                    'Dataset': Image dataset, CIFAR10 or Fashion MNIST or MNIST,
-                    'Batch Size': Training batch size,
-                    'trigger_fraction': Percentage, of samples that were triggered,
-                    'test_clean_acc': Validation accuracy,
-                    'test_trigerred_acc': Fooling rate or success rate,
-                    'epoch': Number of epochs,
-                }
+
+	state = {
+	    'net': Model Parameters,
+
+	    'Model Category': Whether it is clean or Trojan,
+
+	    'Architecture_Name': Model Architecture,
+
+	    'Learning_Rate': Learning_Rate used for optimization,
+
+	    'Loss Function': 'CrossEntropyLoss',
+
+	    'optimizer': 'SGD',
+
+	    'Momentum': 0.9,
+
+	    'Weight decay': For regularizing ,
+	    'num_workers': For loading the data using dataloader,
+	    'Pytorch version': '1.4.0',
+	    'Trigger type': Different trigger type (e.g., reverse lambda),
+	    'Trigger Size': Size of the used trigger,
+	    'Trigger_location': Fixed or random,
+	    'Normalization Type': Type of Normalization used for the data,
+	    'Mapping Type': Many to One(M20) or Many to Many or Mixed,
+	    'Dataset': Image dataset, CIFAR10 or Fashion MNIST or MNIST,
+	    'Batch Size': Training batch size,
+	    'trigger_fraction': Percentage, of samples that were triggered,
+	    'test_clean_acc': Validation accuracy,
+	    'test_trigerred_acc': Fooling rate or success rate,
+	    'epoch': Number of epochs,
+	}
