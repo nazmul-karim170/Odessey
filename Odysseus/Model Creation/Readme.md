@@ -24,47 +24,49 @@ Required python packages-
 	PIL
 	glob
 
-
-
 For different type of trigger generation-
 
 	1. check './trojai/datagen/image_triggers.py'-
-		a) add new type of triggers by changing their shape, e.g. ReverseaLambda, triangular etc. 
-		b) change the size and color using the arguments.   
+		a) Add new type of triggers by changing their shape, e.g. ReverseaLambda, triangular etc. 
+		b) Change the size and color using the arguments.   
 
 
-Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, for generating triggered dataset (First Task) Use these command lines-
+Please download the MNIST, Fashion-MNIST and CIFAR10 datasets from their corresponding websites. I have added the csv files in the "data" folder. After that, generate triggered datasets using these command lines-
 
-	1. For creating trigerred dataset out of cifar10, run-
-		python trigerred_dataset_cifar10.py
-	2. For creating trigerred dataset out of FMNIST, run-
-		python trigerred_dataset_fmnist.py
-	3. For creating trigerred dataset out of MNIST, run-
-		python trigerred_dataset_mnist.py
+For creating trigerred dataset out of cifar10, run-
+	python trigerred_dataset_cifar10.py
+For creating trigerred dataset out of FMNIST, run-
+	python trigerred_dataset_fmnist.py
+For creating trigerred dataset out of MNIST, run-
+	python trigerred_dataset_mnist.py
 
 
 To create clean and trojan models- 
 
-	FOR CIFAR10-
-	
-		1. Run "Cifar10_modelgen_clean.py" for creating clean model.
-		2. Run "Cifar10_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
-		3. Run "Cifar10_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
-		4. Run "Cifar10_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
+FOR CIFAR10-
 
-	FOR Fashion MNIST-
-	
-		1. Run "FashionMNIST_modelgen_clean.py" for creating clean model.
-		2. Run "FashionMNIST_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
-		3. Run "FashionMNIST_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
-		4. Run "FashionMNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
+For creating clean model.
+	python Cifar10_modelgen_clean.py
+For creating "many to many" mapping type trojan models.
+	python Cifar10_modelgen_M2M.py
+For creating "many to one" mapping type trojan models. 
+	python Cifar10_modelgen_M2O.py
+For creating "mixed" mapping type trojan models.
+	python Cifar10_modelgen_mixed.py
 
-	FOR MNIST-
-	
-		1. Run "MNIST_modelgen_clean.py" for creating clean model.
-		2. Run "MNIST_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
-		3. Run "MNIST_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
-		4. Run "MNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
+FOR Fashion MNIST-
+
+	1. Run "FashionMNIST_modelgen_clean.py" for creating clean model.
+	2. Run "FashionMNIST_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
+	3. Run "FashionMNIST_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
+	4. Run "FashionMNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
+
+FOR MNIST-
+
+	1. Run "MNIST_modelgen_clean.py" for creating clean model.
+	2. Run "MNIST_modelgen_M2M.py" for creating "many to many" mapping type trojan models.
+	3. Run "MNIST_modelgen_M2O.py" for creating "many to one" mapping type trojan models. 
+	4. Run "MNIST_modelgen_mixed.py" for creating "mixed" mapping type trojan models.
 
 Checkpoint Description:
                 state = {
