@@ -23,7 +23,7 @@ Required python packages-
 	shutil
 	PIL
 	glob
-
+	
 For different type of trigger generation-
 
 	1. check './trojai/datagen/image_triggers.py'-
