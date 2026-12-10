@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="980" height="460" fill="#ffffff"/>
+  <text x="490" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#0f172a">Odyssey: create, analyse and detect Trojan models</text>
+
+  <!-- Part 1: creation -->
+  <text x="20" y="62" font-weight="bold" fill="#0369a1">1. Odysseus model zoo (Model Creation/)</text>
+  <rect x="20" y="75" width="190" height="105" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+  <text x="115" y="98" text-anchor="middle" font-weight="bold" fill="#0f172a">Datasets</text>
+  <text x="115" y="120" text-anchor="middle" fill="#334155">CIFAR-10</text>
+  <text x="115" y="140" text-anchor="middle" fill="#334155">Fashion-MNIST</text>
+  <text x="115" y="160" text-anchor="middle" fill="#334155">MNIST</text>
+
+  <rect x="240" y="75" width="230" height="105" rx="8" fill="#fef9c3" stroke="#a16207"/>
+  <text x="355" y="98" text-anchor="middle" font-weight="bold" fill="#0f172a">Triggered data (TrojAI datagen)</text>
+  <text x="355" y="120" text-anchor="middle" fill="#334155">trigger shape, size, colour</text>
+  <text x="355" y="140" text-anchor="middle" fill="#334155">random location</text>
+  <text x="355" y="160" text-anchor="middle" fill="#334155">label mapping: M2O / M2M / Mixed</text>
+
+  <rect x="500" y="75" width="220" height="105" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+  <text x="610" y="98" text-anchor="middle" font-weight="bold" fill="#0f172a">Train clean + Trojan models</text>
+  <text x="610" y="120" text-anchor="middle" fill="#334155">ResNet18, VGG19, DenseNet,</text>
+  <text x="610" y="140" text-anchor="middle" fill="#334155">GoogLeNet (+ 4 custom for MNIST)</text>
+  <text x="610" y="160" text-anchor="middle" fill="#334155">metadata stored in each checkpoint</text>
+
+  <rect x="750" y="75" width="210" height="105" rx="8" fill="#dcfce7" stroke="#15803d"/>
+  <text x="855" y="112" text-anchor="middle" font-weight="bold" fill="#0f172a">Odysseus</text>
+  <text x="855" y="134" text-anchor="middle" fill="#334155">over 3,000 clean and</text>
+  <text x="855" y="154" text-anchor="middle" fill="#334155">Trojan PyTorch models</text>
+
+  <line x1="210" y1="127" x2="238" y2="127" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="470" y1="127" x2="498" y2="127" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="720" y1="127" x2="748" y2="127" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- Part 2: detector -->
+  <text x="20" y="232" font-weight="bold" fill="#6d28d9">2. Trojan detector (fake_trojan_detector.py): no trigger knowledge needed</text>
+  <rect x="20" y="245" width="190" height="95" rx="8" fill="#e0f2fe" stroke="#0369a1"/>
+  <text x="115" y="272" text-anchor="middle" font-weight="bold" fill="#0f172a">Model M under test</text>
+  <text x="115" y="294" text-anchor="middle" fill="#334155">+ a few clean samples</text>
+  <text x="115" y="314" text-anchor="middle" fill="#334155">per class</text>
+
+  <rect x="240" y="245" width="230" height="95" rx="8" fill="#ede9fe" stroke="#6d28d9"/>
+  <text x="355" y="270" text-anchor="middle" font-weight="bold" fill="#0f172a">Detector perturbation r_X</text>
+  <text x="355" y="292" text-anchor="middle" fill="#334155">normal of the linearised decision</text>
+  <text x="355" y="310" text-anchor="middle" fill="#334155">boundary around a small batch X,</text>
+  <text x="355" y="328" text-anchor="middle" fill="#334155">scaled to magnitude ξ</text>
+
+  <rect x="500" y="245" width="220" height="95" rx="8" fill="#ede9fe" stroke="#6d28d9"/>
+  <text x="610" y="270" text-anchor="middle" font-weight="bold" fill="#0f172a">Perturb held-out set</text>
+  <text x="610" y="292" text-anchor="middle" fill="#334155">D'_v = {(x + r_X, y)}</text>
+  <text x="610" y="312" text-anchor="middle" fill="#334155">measure Err(M(D'_v))</text>
+
+  <rect x="750" y="245" width="210" height="95" rx="8" fill="#dcfce7" stroke="#15803d"/>
+  <text x="855" y="274" text-anchor="middle" font-weight="bold" fill="#0f172a">Clean vs. Trojan</text>
+  <text x="855" y="296" text-anchor="middle" fill="#334155">a high error rate under r_X</text>
+  <text x="855" y="316" text-anchor="middle" fill="#334155">indicates a Trojan model</text>
+
+  <line x1="210" y1="292" x2="238" y2="292" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="470" y1="292" x2="498" y2="292" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="720" y1="292" x2="748" y2="292" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <rect x="20" y="365" width="940" height="75" rx="10" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="40" y="390" font-weight="bold" fill="#0f172a">Analysis findings</text>
+  <text x="40" y="412" fill="#334155">• Trojan insertion shrinks the classifier margin (especially M2O) and creates a dominant direction in perturbation space.</text>
+  <text x="40" y="430" fill="#334155">• It also changes the non-linearity of the decision boundary around clean data. The detector exploits both effects.</text>
+</svg>

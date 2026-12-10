@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or the Odysseus dataset, please cite the paper below."
+title: "Odyssey: Creation, Analysis and Detection of Trojan Models"
+type: software
+authors:
+  - family-names: Edraki
+    given-names: Marzieh
+  - family-names: Karim
+    given-names: Nazmul
+  - family-names: Rahnavard
+    given-names: Nazanin
+  - family-names: Mian
+    given-names: Ajmal
+  - family-names: Shah
+    given-names: Mubarak
+repository-code: "https://github.com/nazmul-karim170/Odessey"
+keywords:
+  - Trojan detection
+  - backdoor attacks
+  - model zoo
+  - AI security
+preferred-citation:
+  type: article
+  title: "Odyssey: Creation, Analysis and Detection of Trojan Models"
+  authors:
+    - family-names: Edraki
+      given-names: Marzieh
+    - family-names: Karim
+      given-names: Nazmul
+    - family-names: Rahnavard
+      given-names: Nazanin
+    - family-names: Mian
+      given-names: Ajmal
+    - family-names: Shah
+      given-names: Mubarak
+  journal: "IEEE Transactions on Information Forensics and Security"
+  volume: 16
+  start: 4521
+  end: 4533
+  year: 2021
+  doi: "10.1109/TIFS.2021.3108407"
